@@ -3,94 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1728">
+    <meta name="description" content="Contact Engineering Exploration with questions or suggestions about electrical and electronics equipment.">
     <title>Contact | Engineering Exploration</title>
     <link rel="stylesheet" href="abi.css">
 </head>
 <body>
-
 <header class="header">
-    <div class="logo">ENGINEERING EXPLORATION</div>
-    <nav>
-        <a href="homepage.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="footer.html" class="active">Contact</a>
+    <a class="brand" href="index.html" aria-label="Engineering Exploration home"><span class="brand-mark" aria-hidden="true">EE</span><span class="brand-name">Engineering <strong>Exploration</strong></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="footer.html" class="active" aria-current="page">Contact</a>
     </nav>
 </header>
-
-<section class="page-banner">
-    <h1>CONTACT US</h1>
-    <p>Get in touch with Engineering Exploration</p>
-</section>
-
-<section class="contact-section">
-
-    <div class="contact-card">
-
-        <h2>Contact Information</h2>
-
-        <p>
-            Have any questions or suggestions about EE equipment?
-            Feel free to contact us.
-        </p>
-
-        <div class="contact-info">
-            <h3>Email</h3>
-            <a href="mailto:abinav@gmail.com">
-                abinav@gmail.com
-            </a>
-        </div>
-
-        <div class="contact-info">
-            <h3>Website</h3>
-            <p>ENGINEERING EXPLORATION</p>
-        </div>
-
-        <div class="contact-info">
-            <h3>Created By</h3>
-            <p>Abinav</p>
-        </div>
-
-    </div>
-
-    <div class="contact-card">
-
-        <h2>Send a Message</h2>
-
-        <form id="contactForm">
-
-            <input
-                type="text"
-                id="visitorName"
-                placeholder="Your Name"
-                required
-            >
-
-            <input
-                type="email"
-                id="visitorEmail"
-                placeholder="Your Email"
-                required
-            >
-
-            <textarea
-                id="visitorMessage"
-                placeholder="Write your message..."
-                rows="5"
-                required
-            ></textarea>
-
-            <button type="submit" class="main-btn">
-                Send Message
-            </button>
-
-        </form>
-
-    </div>
-
-</section>
-
+<main>
+    <section class="page-hero contact-hero"><div class="page-hero-inner"><p class="eyebrow">LET'S TALK <span class="section-index">/ 05</span></p><h1>Good questions<br>start <span>good things.</span></h1><p>Have a question or an idea for the field guide? We'd be glad to hear from you.</p></div><span class="page-hero-number" aria-hidden="true">EE—05</span></section>
+    <section class="contact-section">
+        <div class="contact-copy"><p class="eyebrow eyebrow-dark">GET IN TOUCH</p><h2>Drop us a line.</h2><p>Send a note about equipment, a suggestion for the site, or anything you'd like to see explained next.</p><div class="contact-detail"><span class="detail-label">EMAIL</span><a href="mailto:abinav@gmail.com">abinav@gmail.com <span aria-hidden="true">↗</span></a></div><div class="contact-detail"><span class="detail-label">MADE BY</span><span>Abinav, with curiosity</span></div></div>
+        <div class="contact-form-wrap"><form id="contactForm"><label for="visitorName">Your name</label><input type="text" id="visitorName" name="name" placeholder="How should we address you?" autocomplete="name" required><label for="visitorEmail">Email address</label><input type="email" id="visitorEmail" name="email" placeholder="you@example.com" autocomplete="email" required><label for="visitorMessage">Your message</label><textarea id="visitorMessage" name="message" placeholder="Tell us what's on your mind..." rows="5" required></textarea><button type="submit" class="button button-primary">Write your message <span aria-hidden="true">→</span></button><p class="form-note">Your email app will open with your message ready to send.</p></form></div>
+    </section>
+</main>
 <footer id="footer-container"></footer>
-
 <script src="abi.jss.js"></script>
 </body>
 </html>
